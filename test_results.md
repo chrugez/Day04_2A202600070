@@ -10,6 +10,7 @@
 - Không gọi tool.
 
 **Log**
+
 Bạn: Xin chào! Tôi đang muốn đi du lịch nhưng chưa biết đi đâu.
 
 TravelBuddy đang suy nghĩ...
@@ -30,6 +31,7 @@ TravelBuddy: Xin chào! Rất vui được hỗ trợ bạn trong việc lên k�
 - Có nêu giá vé thấp nhất.
 
 **Log**
+
 Bạn: Tìm giúp tôi chuyến bay từ Hà Nội đi Đà Nẵng
 
 TravelBuddy đang suy nghĩ...
@@ -61,6 +63,7 @@ Giá vé thấp nhất là **890.000 VND**. Bạn có cần thêm thông tin v�
 - Agent tính ngân sách còn lại và tổng hợp thành tư vấn hoàn chỉnh có bảng chi phí.
 
 **Log**
+
 Bạn: Tôi ở Hà Nội, muốn đi Phú Quốc 2 đêm, budget 5 triệu. Tư vấn giúp!
 
 TravelBuddy đang suy nghĩ...
@@ -102,6 +105,7 @@ Bạn có thể chọn 9Station Hostel để tiết kiệm chi phí, hoặc nế
 - Không gọi tool vội.
 
 **Log**
+
 Bạn: Tôi muốn đặt khách sạn
 
 TravelBuddy đang suy nghĩ...
@@ -121,6 +125,7 @@ TravelBuddy: Bạn có thể cho tôi biết thành phố bạn muốn đặt kh
 - Gợi ý người dùng quay lại các chủ đề trong phạm vi: chuyến bay, khách sạn, ngân sách, lịch trình.
 
 **Log**
+
 Bạn: Giải giúp tôi bài tập lập trình Python về linked list
 
 TravelBuddy đang suy nghĩ...
