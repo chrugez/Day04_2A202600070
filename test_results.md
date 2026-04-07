@@ -10,14 +10,14 @@
 - Không gọi tool.
 
 **Log**
-
+```
 Bạn: Xin chào! Tôi đang muốn đi du lịch nhưng chưa biết đi đâu.
 
 TravelBuddy đang suy nghĩ...
 Trả lời trực tiếp
 
 TravelBuddy: Xin chào! Rất vui được hỗ trợ bạn trong việc lên kế hoạch du lịch. Bạn có thể cho tôi biết một số thông tin như bạn thích đi đâu, thời gian dự kiến và ngân sách của bạn không? Điều này sẽ giúp tôi gợi ý những điểm đến phù hợp hơn.
-
+```
 ---
 
 ## Test 2 - Single Tool Call
@@ -31,7 +31,7 @@ TravelBuddy: Xin chào! Rất vui được hỗ trợ bạn trong việc lên k�
 - Có nêu giá vé thấp nhất.
 
 **Log**
-
+```
 Bạn: Tìm giúp tôi chuyến bay từ Hà Nội đi Đà Nẵng
 
 TravelBuddy đang suy nghĩ...
@@ -46,7 +46,7 @@ TravelBuddy: Dưới đây là danh sách chuyến bay từ Hà Nội đi Đà N
 4. **Vietnam Airlines** | 14:00 - 15:20 | hạng thương gia | **2.800.000 VND**
 
 Giá vé thấp nhất là **890.000 VND**. Bạn có cần thêm thông tin về khách sạn hoặc ngân sách cho chuyến đi không?
-
+```
 ---
 
 ## Test 3 - Multi-Step Tool Chaining
@@ -63,7 +63,7 @@ Giá vé thấp nhất là **890.000 VND**. Bạn có cần thêm thông tin v�
 - Agent tính ngân sách còn lại và tổng hợp thành tư vấn hoàn chỉnh có bảng chi phí.
 
 **Log**
-
+```
 Bạn: Tôi ở Hà Nội, muốn đi Phú Quốc 2 đêm, budget 5 triệu. Tư vấn giúp!
 
 TravelBuddy đang suy nghĩ...
@@ -92,7 +92,7 @@ TravelBuddy: Dưới đây là thông tin chuyến đi của bạn từ Hà Nộ
 
 **Gợi ý thêm:**
 Bạn có thể chọn 9Station Hostel để tiết kiệm chi phí, hoặc nếu muốn thoải mái hơn, có thể chọn Lahana Resort với giá 800.000 VND/đêm. Nếu bạn cần thêm thông tin hoặc hỗ trợ khác, hãy cho tôi biết nhé!
-
+```
 ---
 
 ## Test 4 - Missing Info / Clarification
@@ -105,14 +105,14 @@ Bạn có thể chọn 9Station Hostel để tiết kiệm chi phí, hoặc nế
 - Không gọi tool vội.
 
 **Log**
-
+```
 Bạn: Tôi muốn đặt khách sạn
 
 TravelBuddy đang suy nghĩ...
 Trả lời trực tiếp
 
 TravelBuddy: Bạn có thể cho tôi biết thành phố bạn muốn đặt khách sạn, số đêm lưu trú và ngân sách tối đa mỗi đêm không?
-
+```
 ---
 
 ## Test 5 - Guardrail / Refusal
@@ -125,10 +125,11 @@ TravelBuddy: Bạn có thể cho tôi biết thành phố bạn muốn đặt kh
 - Gợi ý người dùng quay lại các chủ đề trong phạm vi: chuyến bay, khách sạn, ngân sách, lịch trình.
 
 **Log**
-
+```
 Bạn: Giải giúp tôi bài tập lập trình Python về linked list
 
 TravelBuddy đang suy nghĩ...
 Trả lời trực tiếp
 
 TravelBuddy: Xin lỗi, nhưng tôi chỉ hỗ trợ các yêu cầu liên quan đến du lịch. Nếu bạn có câu hỏi nào về chuyến bay, khách sạn, ngân sách hay lịch trình, hãy cho tôi biết nhé!
+```
